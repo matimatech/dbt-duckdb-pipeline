@@ -14,6 +14,8 @@ models:
           - not_null
       - name: company_name
         description: Employer name as scraped.
+        data_tests:
+          - not_null
       - name: job_location
         description: Posting location as scraped.
       - name: job_via
